@@ -1,0 +1,7 @@
+stage,dataset,category,AP50_pct,AP50_95_pct
+before,pop,person,34.93313198,15.65143992
+before,hit,person,91.96557186,49.88251691
+before,hit,car,98.6905122,73.80646465
+after,pop,person,86.09613459,59.04821502
+after,hit,person,91.61140349,49.61174872
+after,hit,car,98.53298193,73.13601258

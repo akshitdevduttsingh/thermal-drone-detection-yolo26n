@@ -1,0 +1,29 @@
+# Local files and notebook state
+.DS_Store
+.ipynb_checkpoints/
+.venv/
+__pycache__/
+.env
+.env.*
+*.pem
+credentials*.json
+token*.json
+
+# Data, model checkpoints and Colab outputs
+data/
+datasets/
+mixed/
+runs/
+weights/
+checkpoints/
+wandb/
+*.cache
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+*.zip
+*.tar*
+*.mp4
+*.avi
